@@ -20,7 +20,7 @@ class TripCreateSerializer(serializers.ModelSerializer):
             "current_cycle_used",
             "coordinates",
         ]
-
+ 
     def create(self, validated_data):
         coordinates = validated_data.pop("coordinates")
         trip = Trip.objects.create(
