@@ -1,1 +1,1 @@
-web: gunicorn truck_management.wsgi
+web: bash entrypoint.sh
