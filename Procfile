@@ -1,1 +1,1 @@
-web: bash entrypoint.sh
+web: bash -c "sleep 3 && python manage.py migrate --noinput && gunicorn truck_management.wsgi:application"
